@@ -15,6 +15,8 @@ This module clears everything from inside the web server's own PHP process:
 - APCu
 - OPcache
 
+![Full Cache Clear configuration page after clearing](screenshot.png)
+
 The Symfony container cache (`var/cache`) is deliberately **not** deleted – removing it
 while customers are browsing can cause errors.
 
